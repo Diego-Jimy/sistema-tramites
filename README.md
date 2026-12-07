@@ -93,3 +93,6 @@ curl -X POST http://localhost:8000/api/ml/predecir \
 | Base de datos | Firebase Firestore |
 | Machine Learning | Scikit-Learn, RandomForest |
 | Deploy local | Uvicorn |
+
+
+El sitio de GitHub Pages se publica desde la raíz de la rama `frontend`.
